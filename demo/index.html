@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image to VRM: a small app</title>
+    <style>
+      body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #111; background: #fff; }
+      main { display: grid; gap: 20px; max-width: 640px; margin: 0 auto; padding: 24px 16px; }
+      canvas { width: 100%; aspect-ratio: 4 / 5; border: 1px solid #ddd; border-radius: 16px; }
+      button, .link { font: inherit; padding: 10px 18px; border: 1px solid #111; border-radius: 999px; background: #111; color: #fff; text-decoration: none; }
+      form, #order { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.182.0/examples/jsm/",
+          "@pixiv/three-vrm": "https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3/lib/three-vrm.module.min.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main>
+      <canvas id="stage"></canvas>
+      <label>Say something with your microphone: <button id="mic" type="button">Start lip sync</button></label>
+      <form id="form">
+        <input id="picture" type="file" accept="image/png,image/jpeg,image/webp" required aria-label="Your picture" />
+        <button>Turn it into an avatar</button>
+      </form>
+      <div id="order" hidden>
+        <a id="open" class="link" target="_blank" rel="noopener">See your avatar</a>
+        <span id="status" aria-live="polite"></span>
+      </div>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
