@@ -1,11 +1,9 @@
-# Almighty Image-to-VRM API 與範例（繁體中文指南）
+# 單張 2D 立繪轉 VRM / VRChat / MMD 3D 角色指南與 API（Almighty）
 
-將單張角色立繪轉為具備眨眼、唇形同步（A/I/U/E/O）與完整 65 根骨架的 VRM / VRChat / MMD 3D 角色之開源 API 範例庫（MIT 授權），內附 `@pixiv/three-vrm` 瀏覽器即時預覽 Demo。
+[English](README.md) | [日本語](README.ja.md) | **繁體中文** | [한국어](README.ko.md)
 
-## 繁體中文線上工具與生成頁
-- [單張立繪生成 VRM 角色（先免費 3D 預覽，滿意再以 NT$160 下載）](https://almighty.you/zh-tw/image-to-vrm)
-- [VRChat 虛擬角色生成（PC / Quest）](https://almighty.you/zh-tw/image-to-vrchat-avatar)
-- [MMD 模型（PMX）生成](https://almighty.you/zh-tw/image-to-mmd-model)
-- [VRChat VCC / ALCOM 免費角色效能檢查器 (VPM)](https://almighty.you/zh-tw/vcc)
-- [VRM 減面與 1.0 / 0.x 版本互轉（免費・免上傳）](https://almighty.you/zh-tw/vrm-optimizer)
-- [Unlimited 通行證與點數包（NT$33 起・新台幣買斷）](https://almighty.you/zh-tw/unlimited)
+透過單張角色立繪於約 3 分鐘生成綁骨 VRM、VRChat 與 MMD（PMX）3D 模型，支援免費 3D 預覽滿意再付費的 Almighty 開發文件與免費範例。
+
+- **圖片轉 VRM 虛擬角色（單個 NT$160 / 4 個 NT$490 / 10 個 NT$980）**: https://almighty.you/zh-tw/image-to-vrm
+- **Unlimited 月付方案（每月 US$5）與 Studio 3D 道具點數包（NT$65 起）**: https://almighty.you/zh-tw/unlimited
+- **BOOTH 免費 0 元商店（CC0 角色包與 Moonrise 舞台）**: https://almighty3d.booth.pm/
