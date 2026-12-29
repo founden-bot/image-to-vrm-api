@@ -1,11 +1,10 @@
-# Almighty Image-to-VRM API & Demo（日本語ガイド）
+# 立ち絵1枚から VRM / VRChat / MMD 3Dモデル生成ガイド＆API（Almighty）
 
-イラスト1枚から、まばたき・口パク（あいうえお）・65本ボーン付きの VRM / VRChat / MMD 3Dキャラクターを生成するAPI・サンプル集（MITライセンス）です。`@pixiv/three-vrm` でのブラウザ再生・リップシンクデモを同梱しています。
+[English](README.md) | **日本語** | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
-## 日本語Webメーカー・無料ツール（登録不要で試せます）
-- [イラスト1枚から VRM 作成（無料3Dプレビュー後に ¥800 で購入）](https://almighty.you/ja/image-to-vrm)
-- [VRChat アバター作成（PC・Quest対応）](https://almighty.you/ja/image-to-vrchat-avatar)
-- [MMD モデル（PMX）作成](https://almighty.you/ja/image-to-mmd-model)
-- [VRChat VCC / ALCOM 無料アバターパフォーマンスチェッカー (VPM)](https://almighty.you/ja/vcc)
-- [VRM 軽量化・VRM 1.0 / 0.x バージョン変換（無料）](https://almighty.you/ja/vrm-optimizer)
-- [Unlimited パス・クレジット料金（¥160〜・日本円買い切り）](https://almighty.you/ja/unlimited)
+2D 立ち絵イラストからリグ済み VRM・VRChat・MMD（PMX）モデルを約3分で生成し、購入前に無料3Dプレビュー確認できる Almighty のドキュメント・サンプル集です。
+
+- **立ち絵から VRM 作成（1体 800円 / 4体 2,480円 / 10体 4,980円）**: https://almighty.you/ja/image-to-vrm
+- **立ち絵から MMD（PMX）作成**: https://almighty.you/ja/image-to-mmd-model
+- **Unlimited 月額プラン（US$5/月）＆Studio 小物クレジットパック（320円〜）**: https://almighty.you/ja/unlimited
+- **BOOTH 無料0円ショップ（CC0 アバター＆Moonriseステージ）**: https://almighty3d.booth.pm/
